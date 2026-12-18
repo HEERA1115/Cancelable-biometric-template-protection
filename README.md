@@ -5,9 +5,6 @@ Face authentication system that protects biometric templates using cancelable tr
 ## Problem
 Passwords can be changed after a leak. Faces cannot. Storing raw face templates in a database is therefore a permanent risk.
 
-## Architecture
-![Architecture](screenshots/architecture-diagram.png)
-
 ## Solution
 - Face detection using YuNet
 - Face embedding (128-d) using SFace
